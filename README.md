@@ -1,17 +1,20 @@
 # simple_note_app
 
-A new Flutter project.
+Sinh viên thực hiện: Huỳnh Văn Khá - 2224802010318
+Môn học: Phát triển ứng dụng di động đa nền tảng
 
-## Getting Started
+## Demo
 
-This project is a starting point for a Flutter application.
+Dưới đây là một số hình ảnh demo các tính năng của ứng dụng:
 
-A few resources to get you started if this is your first Flutter project:
+| Hình 1 | Hình 2 |
+|:---:|:---:|
+| <img src="demo/demo_1.png" width="300"> | <img src="demo/demo_2.png" width="300"> |
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+| Hình 3 | Hình 4 |
+|:---:|:---:|
+| <img src="demo/demo_3.png" width="300"> | <img src="demo/demo_4.png" width="300"> |
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+| Hình 5 | Hình 6 |
+|:---:|:---:|
+| <img src="demo/demo_5.png" width="300"> | <img src="demo/demo7.png" width="300"> |
